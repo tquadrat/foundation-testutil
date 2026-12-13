@@ -12,4 +12,4 @@ Some tool classes that I use for my JUnit tests.
     </dependency>
     ```
 ---  
-Last updated: 2026-12-11T20:49:40.817405786+01:00[Europe/Berlin]
+Last updated: 2026-12-13T21:28:43.623894122+01:00[Europe/Berlin]
