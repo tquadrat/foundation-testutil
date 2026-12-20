@@ -8,8 +8,8 @@ Some tool classes that I use for my JUnit tests.
     <dependency>
         <groupId>org.tquadrat.library</groupId>
         <artifactId>org.tquadrat.foundation.testutil</artifactId>
-        <version>0.25.16</version>
+        <version>0.25.17</version>
     </dependency>
     ```
 ---  
-Last updated: 2026-12-17T10:23:41.371967521+01:00[Europe/Berlin]
+Last updated: 2026-12-20T14:42:50.94557162+01:00[Europe/Berlin]
