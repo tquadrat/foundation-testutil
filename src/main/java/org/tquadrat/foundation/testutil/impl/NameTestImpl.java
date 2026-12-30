@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2023 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -26,11 +26,11 @@ import javax.lang.model.element.Name;
 import org.apiguardian.api.API;
 
 /**
- *  An implementation of
+ *  <p>{@summary An implementation of
  *  {@link Name}
- *  for test purposes.
+ *  for test purposes.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: NameTestImpl.java 1074 2023-10-02 12:05:06Z tquadrat $
  *  @since 0.0.1
  */
@@ -41,7 +41,7 @@ public class NameTestImpl implements Name
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The value.
+     *  <p>{@summary The value.}</p>
      */
     private final String m_Value;
 
@@ -49,7 +49,7 @@ public class NameTestImpl implements Name
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code NameTestImpl} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  value   The value.
      */

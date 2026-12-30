@@ -48,7 +48,7 @@ loadScripts(document, 'script');</script>
 <noscript>
 <div>JavaScript is disabled on your browser.</div>
 </noscript>
-<header role="banner"><div style="overflow:auto;"><img src="../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Test Utilities<br>org.tquadrat.foundation.testutil 0.25.17 API</p></div>      <p>Build: 2026-12-26T16:33:29.030440950Z[UTC]</p>      </div>
+<header role="banner"><div style="overflow:auto;"><img src="../../../../resources/tquadrat_logo.jpg" alt="tquadrat.org"style="float:right;"><div style="font-family:sans-serif;font-size:40px;font-weight:bold;padding-left:30px;"><p>tquadrat's <i>Foundation</i> Test Utilities<br>org.tquadrat.foundation.testutil 0.25.17 API</p></div>      <p>Build: 2026-12-30T19:35:05.294759213Z[UTC]</p>      </div>
 <nav role="navigation">
 <!-- ========= START OF TOP NAVBAR ======= -->
 <div class="top-nav" id="navbar-top">
@@ -60,6 +60,7 @@ loadScripts(document, 'script');</script>
 <li class="nav-bar-cell1-rev">Class</li>
 <li><a href="class-use/TestBaseClass.html">Use</a></li>
 <li><a href="package-tree.html">Tree</a></li>
+<li><a href="../../../../deprecated-list.html">Deprecated</a></li>
 <li><a href="../../../../index-files/index-1.html">Index</a></li>
 <li><a href="../../../../search.html">Search</a></li>
 <li><a href="../../../../help-doc.html#class">Help</a></li>
@@ -146,10 +147,10 @@ loadScripts(document, 'script');</script>
      <a href="https://apiguardian-team.github.io/apiguardian/docs/current/api/org/apiguardian/api/API.html#since()" title="class or interface in org.apiguardian.api" class="external-link">since</a>="0.0.5")
 </span><span class="modifiers">public abstract class </span><span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-72">TestBaseClass</a></span>
 <span class="extends-implements">extends org.easymock.EasyMockSupport</span></div>
-<div class="block">A base class for JUnit test classes.</div>
+<div class="block"><p>A base class for JUnit test classes.</p></div>
 <dl class="notes">
-<dt>Extauthor:</dt>
-<dd>Thomas Thrien - thomas.thrien@tquadrat.org</dd>
+<dt><span class="simpleTagLabel">Author:</span></dt>
+  <dd>Thomas Thrien (<a href="mailto:thomas.thrien@tquadrat.org">thomas.thrien@tquadrat.org</a>)</dd>
 <dt>Version:</dt>
 <dd>$Id: TestBaseClass.java 1258 2026-06-04 18:33:06Z tquadrat $</dd>
 <dt>Since:</dt>
@@ -227,8 +228,8 @@ loadScripts(document, 'script');</script>
 <div class="col-first odd-row-color"><code>private boolean</code></div>
 <div class="col-second odd-row-color"><code><a href="#m_SkipThreadTest" class="member-name-link">m_SkipThreadTest</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">Flag that controls whether the test regarding additional threads will
-be performed or not.</div>
+<div class="block">Flag that controls whether the test regarding additional
+threads will be performed or not.</div>
 </div>
 <div class="col-first even-row-color"><code>private static <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Properties.html" title="class or interface in java.util" class="external-link">Properties</a></code></div>
 <div class="col-second even-row-color"><code><a href="#m_SystemProperties" class="member-name-link">m_SystemProperties</a></code></div>
@@ -238,17 +239,26 @@ be performed or not.</div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#MSG_ExceptionNotThrown" class="member-name-link">MSG_ExceptionNotThrown</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The message for an exception that was not thrown: "Expected Exception \'%s\' was not thrown".</div>
+<div class="block"><span class="deprecated-label">Deprecated, for removal: This API element is subject to removal in a future version.</span>
+<div class="deprecation-comment">No longer used when <code>assertThrows()</code> is used for the
+    tests regarding the exceptions.</div>
+</div>
 </div>
 <div class="col-first even-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second even-row-color"><code><a href="#MSG_ExceptionThrown" class="member-name-link">MSG_ExceptionThrown</a></code></div>
 <div class="col-last even-row-color">
-<div class="block">The message for an unexpected exception that was thrown: "Unexpected Exception \'%s\' was thrown".</div>
+<div class="block"><span class="deprecated-label">Deprecated, for removal: This API element is subject to removal in a future version.</span>
+<div class="deprecation-comment">No longer used when <code>assertThrows()</code> is used for the
+    tests regarding the exceptions.</div>
+</div>
 </div>
 <div class="col-first odd-row-color"><code>static final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></code></div>
 <div class="col-second odd-row-color"><code><a href="#MSG_WrongExceptionThrown" class="member-name-link">MSG_WrongExceptionThrown</a></code></div>
 <div class="col-last odd-row-color">
-<div class="block">The message that another than the expected exception was thrown: "Wrong Exception type; caught \'%2$s\' but \'%1$s\' was expected".</div>
+<div class="block"><span class="deprecated-label">Deprecated, for removal: This API element is subject to removal in a future version.</span>
+<div class="deprecation-comment">No longer used when <code>assertThrows()</code> is used for the
+    tests regarding the exceptions.</div>
+</div>
 </div>
 </div>
 <div class="inherited-list">
@@ -268,7 +278,7 @@ be performed or not.</div>
 <div class="col-first even-row-color"><code>protected </code></div>
 <div class="col-constructor-name even-row-color"><code><a href="#%3Cinit%3E()" class="member-name-link">TestBaseClass</a>()</code></div>
 <div class="col-last even-row-color">
-<div class="block">Creates a new <code>TestBaseClass</code> instance.</div>
+<div class="block">Creates a new instance of <code>TestBaseClass</code>.</div>
 </div>
 </div>
 </section>
@@ -287,28 +297,20 @@ be performed or not.</div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>protected static final void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#assertThatJDKAssertionAreEnabled()" class="member-name-link">assertThatJDKAssertionAreEnabled</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4">
-<div class="block">As the name of the method indicates, it asserts that the JDK assertions
-are enabled.<br>
-<br>The method uses
-<a href="TestUtils.html#isAssertionOn()"><code>TestUtils.isAssertionOn()</code></a> to check whether JDK assertion is
-currently activated, meaning that the program was started with the
-command line flags <code>-ea</code> or <code>-enableassertions</code>.<br>
-<br>Unfortunately, it is possible to activate assertions for some
-selected packages only (and <code>org.tquadrat.test</code> may not be
-amongst these), or <code>org.tquadrat.test</code> is explicitly disabled
-with <code>-da</code> or <code>-disableassertions</code> (or – most mean!</div>
+<div class="block">As the name of the method indicates, it asserts that the
+JDK assertions are enabled.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>protected final void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#assertThatSystemPropertiesWereNotChanged()" class="member-name-link">assertThatSystemPropertiesWereNotChanged</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">As the name of the method indicates, it asserts that the system
-properties were not modified.</div>
+<div class="block">As the name of the method indicates, it asserts that the
+system properties were not modified.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>protected final void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#assertThatThereAreNoMoreLiveThreadsThanBeforeSetup()" class="member-name-link">assertThatThereAreNoMoreLiveThreadsThanBeforeSetup</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">As the name of the method indicates, it asserts that there are no more
-living threads than there had been before setup.</div>
+<div class="block">As the name of the method indicates, it asserts that there
+are no more living threads than there had been before setup.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>protected final <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/PrintStream.html" title="class or interface in java.io" class="external-link">PrintStream</a></code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#getDefaultErrorStream()" class="member-name-link">getDefaultErrorStream</a>()</code></div>
@@ -323,13 +325,14 @@ living threads than there had been before setup.</div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>protected final boolean</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#hasNetwork()" class="member-name-link">hasNetwork</a>()</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Checks whether the machine, that runs the current test, has network
-configured.</div>
+<div class="block">Checks whether the machine, that runs the current test,
+has network configured.</div>
 </div>
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>protected final void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#obtainLiveThreads()" class="member-name-link">obtainLiveThreads</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">References to all currently running threads will be stored.</div>
+<div class="block">References to all currently running threads will be
+stored.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>protected final void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#resetDefaultSettings()" class="member-name-link">resetDefaultSettings</a>()</code></div>
@@ -367,7 +370,8 @@ and
 <div class="col-first even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>final void</code></div>
 <div class="col-second even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#skipThreadTest()" class="member-name-link">skipThreadTest</a>()</code></div>
 <div class="col-last even-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Sets the thread test flag to <code>true</code>, disabling that test.</div>
+<div class="block">Sets the thread test flag to <code>true</code>, disabling that
+test.</div>
 </div>
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code>protected static void</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab1 method-summary-table-tab4"><code><a href="#storeSystemProperties()" class="member-name-link">storeSystemProperties</a>()</code></div>
@@ -383,20 +387,7 @@ and
 <div class="col-first odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code>protected final boolean</code></div>
 <div class="col-second odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4"><code><a href="#validateAsStaticClass(java.lang.Class)" class="member-name-link">validateAsStaticClass</a><wbr>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;?&gt;&nbsp;candidate)</code></div>
 <div class="col-last odd-row-color method-summary-table method-summary-table-tab2 method-summary-table-tab4">
-<div class="block">Validates whether a class is really a static class.<br>
-<br>A class is <i>static</i> when it has the following characteristics:
-
-The class is final.
-All methods are static.
-Only the default constructor may exist, this has to be private,
-and it has to throw an
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Error.html" title="class or interface in java.lang" class="external-link"><code>Error</code></a>
-on invocation.
-
-If a test fails, the result is written to
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/System.html#out" title="class or interface in java.lang" class="external-link"><code>System.out</code></a>.<br>
-<br>The method will not check for the <code>&amp;#64;UtilityClass</code>
-annotation as this has only the retention level <code>SOURCE</code>.</div>
+<div class="block">Validates whether a class is really a static class.</div>
 </div>
 </div>
 </div>
@@ -422,7 +413,13 @@ annotation as this has only the retention level <code>SOURCE</code>.</div>
 <section class="detail" id="MSG_ExceptionNotThrown">
 <h3>MSG_ExceptionNotThrown</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-82">MSG_ExceptionNotThrown</a></span></div>
+<div class="member-signature"><span class="annotations"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Deprecated.html" title="class or interface in java.lang" class="external-link">@Deprecated</a>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Deprecated.html#since()" title="class or interface in java.lang" class="external-link">since</a>="0.25.18",
+            <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Deprecated.html#forRemoval()" title="class or interface in java.lang" class="external-link">forRemoval</a>=true)
+</span><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-85">MSG_ExceptionNotThrown</a></span></div>
+<div class="deprecation-block"><span class="deprecated-label">Deprecated, for removal: This API element is subject to removal in a future version.</span>
+<div class="deprecation-comment">No longer used when <code>assertThrows()</code> is used for the
+    tests regarding the exceptions.</div>
+</div>
 <div class="block">The message for an exception that was not thrown: "Expected Exception \'%s\' was not thrown".</div>
 <dl class="notes">
 <dt>See Also:</dt>
@@ -439,7 +436,13 @@ annotation as this has only the retention level <code>SOURCE</code>.</div>
 <section class="detail" id="MSG_ExceptionThrown">
 <h3>MSG_ExceptionThrown</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-88">MSG_ExceptionThrown</a></span></div>
+<div class="member-signature"><span class="annotations"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Deprecated.html" title="class or interface in java.lang" class="external-link">@Deprecated</a>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Deprecated.html#since()" title="class or interface in java.lang" class="external-link">since</a>="0.25.18",
+            <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Deprecated.html#forRemoval()" title="class or interface in java.lang" class="external-link">forRemoval</a>=true)
+</span><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-95">MSG_ExceptionThrown</a></span></div>
+<div class="deprecation-block"><span class="deprecated-label">Deprecated, for removal: This API element is subject to removal in a future version.</span>
+<div class="deprecation-comment">No longer used when <code>assertThrows()</code> is used for the
+    tests regarding the exceptions.</div>
+</div>
 <div class="block">The message for an unexpected exception that was thrown: "Unexpected Exception \'%s\' was thrown".</div>
 <dl class="notes">
 <dt>See Also:</dt>
@@ -456,7 +459,13 @@ annotation as this has only the retention level <code>SOURCE</code>.</div>
 <section class="detail" id="MSG_WrongExceptionThrown">
 <h3>MSG_WrongExceptionThrown</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-94">MSG_WrongExceptionThrown</a></span></div>
+<div class="member-signature"><span class="annotations"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Deprecated.html" title="class or interface in java.lang" class="external-link">@Deprecated</a>(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Deprecated.html#since()" title="class or interface in java.lang" class="external-link">since</a>="0.25.18",
+            <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Deprecated.html#forRemoval()" title="class or interface in java.lang" class="external-link">forRemoval</a>=true)
+</span><span class="modifiers">public static final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-105">MSG_WrongExceptionThrown</a></span></div>
+<div class="deprecation-block"><span class="deprecated-label">Deprecated, for removal: This API element is subject to removal in a future version.</span>
+<div class="deprecation-comment">No longer used when <code>assertThrows()</code> is used for the
+    tests regarding the exceptions.</div>
+</div>
 <div class="block">The message that another than the expected exception was thrown: "Wrong Exception type; caught \'%2$s\' but \'%1$s\' was expected".</div>
 <dl class="notes">
 <dt>See Also:</dt>
@@ -473,8 +482,8 @@ annotation as this has only the retention level <code>SOURCE</code>.</div>
 <section class="detail" id="m_DefaultErrorStream">
 <h3>m_DefaultErrorStream</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/PrintStream.html" title="class or interface in java.io" class="external-link">PrintStream</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-103">m_DefaultErrorStream</a></span></div>
-<div class="block">The default error output stream.</div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/PrintStream.html" title="class or interface in java.io" class="external-link">PrintStream</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-115">m_DefaultErrorStream</a></span></div>
+<div class="block"><p>The default error output stream.</p></div>
 </div>
 </section>
 </li>
@@ -482,8 +491,8 @@ annotation as this has only the retention level <code>SOURCE</code>.</div>
 <section class="detail" id="m_DefaultInputStream">
 <h3>m_DefaultInputStream</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/InputStream.html" title="class or interface in java.io" class="external-link">InputStream</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-108">m_DefaultInputStream</a></span></div>
-<div class="block">The default input stream.</div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/InputStream.html" title="class or interface in java.io" class="external-link">InputStream</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-120">m_DefaultInputStream</a></span></div>
+<div class="block"><p>The default input stream.</p></div>
 </div>
 </section>
 </li>
@@ -491,9 +500,9 @@ annotation as this has only the retention level <code>SOURCE</code>.</div>
 <section class="detail" id="m_DefaultLocale">
 <h3>m_DefaultLocale</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Locale.html" title="class or interface in java.util" class="external-link">Locale</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-114">m_DefaultLocale</a></span></div>
-<div class="block">The default
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Locale.html" title="class or interface in java.util" class="external-link"><code>Locale</code></a>.</div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Locale.html" title="class or interface in java.util" class="external-link">Locale</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-126">m_DefaultLocale</a></span></div>
+<div class="block"><p>The default
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Locale.html" title="class or interface in java.util" class="external-link"><code>Locale</code></a>.</p></div>
 </div>
 </section>
 </li>
@@ -501,8 +510,8 @@ annotation as this has only the retention level <code>SOURCE</code>.</div>
 <section class="detail" id="m_DefaultOutputStream">
 <h3>m_DefaultOutputStream</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/PrintStream.html" title="class or interface in java.io" class="external-link">PrintStream</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-119">m_DefaultOutputStream</a></span></div>
-<div class="block">The default output stream.</div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/PrintStream.html" title="class or interface in java.io" class="external-link">PrintStream</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-131">m_DefaultOutputStream</a></span></div>
+<div class="block"><p>The default output stream.</p></div>
 </div>
 </section>
 </li>
@@ -510,9 +519,9 @@ annotation as this has only the retention level <code>SOURCE</code>.</div>
 <section class="detail" id="m_DefaultTimeZone">
 <h3>m_DefaultTimeZone</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/TimeZone.html" title="class or interface in java.util" class="external-link">TimeZone</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-125">m_DefaultTimeZone</a></span></div>
-<div class="block">The default
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/TimeZone.html" title="class or interface in java.util" class="external-link"><code>TimeZone</code></a>.</div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/TimeZone.html" title="class or interface in java.util" class="external-link">TimeZone</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-137">m_DefaultTimeZone</a></span></div>
+<div class="block"><p>The default
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/TimeZone.html" title="class or interface in java.util" class="external-link"><code>TimeZone</code></a>.</p></div>
 </div>
 </section>
 </li>
@@ -520,9 +529,9 @@ annotation as this has only the retention level <code>SOURCE</code>.</div>
 <section class="detail" id="m_DefaultZoneId">
 <h3>m_DefaultZoneId</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-132">m_DefaultZoneId</a></span></div>
-<div class="block">The default
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link"><code>ZoneId</code></a>.</div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link">ZoneId</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-144">m_DefaultZoneId</a></span></div>
+<div class="block"><p>The default
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link"><code>ZoneId</code></a>.</p></div>
 </div>
 </section>
 </li>
@@ -530,8 +539,8 @@ annotation as this has only the retention level <code>SOURCE</code>.</div>
 <section class="detail" id="m_LiveThreadsBeforeSetup">
 <h3>m_LiveThreadsBeforeSetup</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Collection.html" title="class or interface in java.util" class="external-link">Collection</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Thread.html" title="class or interface in java.lang" class="external-link">Thread</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-138">m_LiveThreadsBeforeSetup</a></span></div>
-<div class="block">Threads that are alive before the test is started.</div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Collection.html" title="class or interface in java.util" class="external-link">Collection</a>&lt;<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Thread.html" title="class or interface in java.lang" class="external-link">Thread</a>&gt;</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-150">m_LiveThreadsBeforeSetup</a></span></div>
+<div class="block"><p>Threads that are alive before the test is started.</p></div>
 </div>
 </section>
 </li>
@@ -539,9 +548,9 @@ annotation as this has only the retention level <code>SOURCE</code>.</div>
 <section class="detail" id="m_SkipThreadTest">
 <h3>m_SkipThreadTest</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-146">m_SkipThreadTest</a></span></div>
-<div class="block">Flag that controls whether the test regarding additional threads will
-be performed or not.</div>
+<div class="member-signature"><span class="modifiers">private</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-158">m_SkipThreadTest</a></span></div>
+<div class="block"><p>Flag that controls whether the test regarding additional
+threads will be performed or not.</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -557,8 +566,8 @@ be performed or not.</div>
 <section class="detail" id="m_SystemProperties">
 <h3>m_SystemProperties</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">private static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Properties.html" title="class or interface in java.util" class="external-link">Properties</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-151">m_SystemProperties</a></span></div>
-<div class="block">The system properties.</div>
+<div class="member-signature"><span class="modifiers">private static</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Properties.html" title="class or interface in java.util" class="external-link">Properties</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-163">m_SystemProperties</a></span></div>
+<div class="block"><p>The system properties.</p></div>
 </div>
 </section>
 </li>
@@ -574,8 +583,8 @@ be performed or not.</div>
 <section class="detail" id="&lt;init&gt;()">
 <h3>TestBaseClass</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-160">TestBaseClass</a></span>()</div>
-<div class="block">Creates a new <code>TestBaseClass</code> instance.</div>
+<div class="member-signature"><span class="modifiers">protected</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-172">TestBaseClass</a></span>()</div>
+<div class="block"><p>Creates a new instance of <code>TestBaseClass</code>.</p></div>
 </div>
 </section>
 </li>
@@ -592,20 +601,20 @@ be performed or not.</div>
 <h3>assertThatJDKAssertionAreEnabled</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="annotations">@BeforeAll
-</span><span class="modifiers">protected static final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-185">assertThatJDKAssertionAreEnabled</a></span>()</div>
-<div class="block">As the name of the method indicates, it asserts that the JDK assertions
-are enabled.<br>
-<br>The method uses
+</span><span class="modifiers">protected static final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-197">assertThatJDKAssertionAreEnabled</a></span>()</div>
+<div class="block"><p>As the name of the method indicates, it asserts that the
+JDK assertions are enabled.</p>
+<p>The method uses
 <a href="TestUtils.html#isAssertionOn()"><code>TestUtils.isAssertionOn()</code></a> to check whether JDK assertion is
 currently activated, meaning that the program was started with the
-command line flags <code>-ea</code> or <code>-enableassertions</code>.<br>
-<br>Unfortunately, it is possible to activate assertions for some
+command line flags <code>-ea</code> or <code>-enableassertions</code>.</p>
+<p>Unfortunately, it is possible to activate assertions for some
 selected packages only (and <code>org.tquadrat.test</code> may not be
 amongst these), or <code>org.tquadrat.test</code> is explicitly disabled
 with <code>-da</code> or <code>-disableassertions</code> (or – most mean! –
-assertions are <i>only</i> activated for <code>org.tquadrat.test</code>}.
+assertions are <i>only</i> activated for <code>org.tquadrat.test</code>)}.
 Therefore, the outcome of this method will not guarantee for one
-hundred percent that assertion are always thrown where necessary.</div>
+hundred per cent that assertion are always thrown where necessary.</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -622,9 +631,9 @@ hundred percent that assertion are always thrown where necessary.</div>
 <h3>assertThatSystemPropertiesWereNotChanged</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="annotations">@AfterEach
-</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-198">assertThatSystemPropertiesWereNotChanged</a></span>()</div>
-<div class="block">As the name of the method indicates, it asserts that the system
-properties were not modified.</div>
+</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-210">assertThatSystemPropertiesWereNotChanged</a></span>()</div>
+<div class="block"><p>As the name of the method indicates, it asserts that the
+system properties were not modified.</p></div>
 </div>
 </section>
 </li>
@@ -633,9 +642,9 @@ properties were not modified.</div>
 <h3>assertThatThereAreNoMoreLiveThreadsThanBeforeSetup</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="annotations">@AfterEach
-</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-236">assertThatThereAreNoMoreLiveThreadsThanBeforeSetup</a></span>()</div>
-<div class="block">As the name of the method indicates, it asserts that there are no more
-living threads than there had been before setup.</div>
+</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-249">assertThatThereAreNoMoreLiveThreadsThanBeforeSetup</a></span>()</div>
+<div class="block"><p>As the name of the method indicates, it asserts that there
+are no more living threads than there had been before setup.</p></div>
 </div>
 </section>
 </li>
@@ -643,8 +652,8 @@ living threads than there had been before setup.</div>
 <section class="detail" id="getDefaultErrorStream()">
 <h3>getDefaultErrorStream</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/PrintStream.html" title="class or interface in java.io" class="external-link">PrintStream</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-278">getDefaultErrorStream</a></span>()</div>
-<div class="block">Returns the default error stream.</div>
+<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/PrintStream.html" title="class or interface in java.io" class="external-link">PrintStream</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-292">getDefaultErrorStream</a></span>()</div>
+<div class="block"><p>Returns the default error stream.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The default error stream.</dd>
@@ -656,8 +665,8 @@ living threads than there had been before setup.</div>
 <section class="detail" id="getDefaultOutputStream()">
 <h3>getDefaultOutputStream</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/PrintStream.html" title="class or interface in java.io" class="external-link">PrintStream</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-285">getDefaultOutputStream</a></span>()</div>
-<div class="block">Returns the default output stream.</div>
+<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/PrintStream.html" title="class or interface in java.io" class="external-link">PrintStream</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-299">getDefaultOutputStream</a></span>()</div>
+<div class="block"><p>Returns the default output stream.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd>The default output stream.</dd>
@@ -669,9 +678,9 @@ living threads than there had been before setup.</div>
 <section class="detail" id="hasNetwork()">
 <h3>hasNetwork</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-294">hasNetwork</a></span>()</div>
-<div class="block">Checks whether the machine, that runs the current test, has network
-configured.</div>
+<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-308">hasNetwork</a></span>()</div>
+<div class="block"><p>Checks whether the machine, that runs the current test,
+has network configured.</p></div>
 <dl class="notes">
 <dt>Returns:</dt>
 <dd><code>true</code> if the current machine has a network configured,
@@ -685,8 +694,9 @@ configured.</div>
 <h3>obtainLiveThreads</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="annotations">@BeforeEach
-</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-317">obtainLiveThreads</a></span>()</div>
-<div class="block">References to all currently running threads will be stored.</div>
+</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-332">obtainLiveThreads</a></span>()</div>
+<div class="block"><p>References to all currently running threads will be
+stored.</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -704,12 +714,12 @@ configured.</div>
 <h3>resetDefaultSettings</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="annotations">@BeforeEach
-</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-334">resetDefaultSettings</a></span>()</div>
-<div class="block">Resets the default settings for
+</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-349">resetDefaultSettings</a></span>()</div>
+<div class="block"><p>Resets the default settings for
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Locale.html" title="class or interface in java.util" class="external-link"><code>Locale</code></a>,
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/TimeZone.html" title="class or interface in java.util" class="external-link"><code>TimeZone</code></a>,
 and
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link"><code>ZoneId</code></a>.</div>
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link"><code>ZoneId</code></a>.</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -728,8 +738,8 @@ and
 <h3>resetDefaultStreams</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="annotations">@AfterEach
-</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-345">resetDefaultStreams</a></span>()</div>
-<div class="block">Resets the default streams.</div>
+</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-360">resetDefaultStreams</a></span>()</div>
+<div class="block"><p>Resets the default streams.</p></div>
 </div>
 </section>
 </li>
@@ -738,8 +748,8 @@ and
 <h3>resetSkipThreadTest</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="annotations">@BeforeEach
-</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-356">resetSkipThreadTest</a></span>()</div>
-<div class="block">Resets the thread test flag.</div>
+</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-371">resetSkipThreadTest</a></span>()</div>
+<div class="block"><p>Resets the thread test flag.</p></div>
 </div>
 </section>
 </li>
@@ -748,12 +758,12 @@ and
 <h3>saveDefaultSettings</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="annotations">@BeforeEach
-</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-370">saveDefaultSettings</a></span>()</div>
-<div class="block">Saves the default settings for
+</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-385">saveDefaultSettings</a></span>()</div>
+<div class="block"><p>Saves the default settings for
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Locale.html" title="class or interface in java.util" class="external-link"><code>Locale</code></a>,
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/TimeZone.html" title="class or interface in java.util" class="external-link"><code>TimeZone</code></a>,
 and
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link"><code>ZoneId</code></a>.</div>
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/ZoneId.html" title="class or interface in java.time" class="external-link"><code>ZoneId</code></a>.</p></div>
 <dl class="notes">
 <dt>See Also:</dt>
 <dd>
@@ -772,8 +782,8 @@ and
 <h3>saveDefaultStreams</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="annotations">@BeforeEach
-</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-382">saveDefaultStreams</a></span>()</div>
-<div class="block">Saves the default streams.</div>
+</span><span class="modifiers">protected final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-397">saveDefaultStreams</a></span>()</div>
+<div class="block"><p>Saves the default streams.</p></div>
 </div>
 </section>
 </li>
@@ -781,8 +791,9 @@ and
 <section class="detail" id="skipThreadTest()">
 <h3>skipThreadTest</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-393">skipThreadTest</a></span>()</div>
-<div class="block">Sets the thread test flag to <code>true</code>, disabling that test.</div>
+<div class="member-signature"><span class="modifiers">public final</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-409">skipThreadTest</a></span>()</div>
+<div class="block"><p>Sets the thread test flag to <code>true</code>, disabling that
+test.</p></div>
 </div>
 </section>
 </li>
@@ -791,9 +802,9 @@ and
 <h3>storeSystemProperties</h3>
 <div class="horizontal-scroll">
 <div class="member-signature"><span class="annotations">@BeforeAll
-</span><span class="modifiers">protected static</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-399">storeSystemProperties</a></span>()</div>
-<div class="block">Keep the
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/System.html#getProperties()" title="class or interface in java.lang" class="external-link">system properties</a>.</div>
+</span><span class="modifiers">protected static</span>&nbsp;<span class="return-type">void</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-415">storeSystemProperties</a></span>()</div>
+<div class="block"><p>Keep the
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/System.html#getProperties()" title="class or interface in java.lang" class="external-link">system properties</a>.</p></div>
 </div>
 </section>
 </li>
@@ -801,11 +812,11 @@ and
 <section class="detail" id="translateEscapes(java.lang.CharSequence)">
 <h3>translateEscapes</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-417">translateEscapes</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/CharSequence.html" title="class or interface in java.lang" class="external-link">CharSequence</a>&nbsp;input)</span></div>
-<div class="block">Translates the escape sequences in a String. Refer to
+<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type"><a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html" title="class or interface in java.lang" class="external-link">String</a></span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-434">translateEscapes</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/CharSequence.html" title="class or interface in java.lang" class="external-link">CharSequence</a>&nbsp;input)</span></div>
+<div class="block"><p>Translates the escape sequences in a String. Refer to
 <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html#translateEscapes()" title="class or interface in java.lang" class="external-link"><code>String.translateEscapes()</code></a>
-for the details.<br>
-<br>Use this method to convert the input from CSV files or alike.</div>
+for the details.</p>
+<p>Use this method to convert the input from CSV files or alike.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>input</code> - The input String; can be <code>null</code>.</dd>
@@ -822,21 +833,22 @@ for the details.<br>
 <section class="detail" id="validateAsStaticClass(java.lang.Class)">
 <h3>validateAsStaticClass</h3>
 <div class="horizontal-scroll">
-<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-446">validateAsStaticClass</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;?&gt;&nbsp;candidate)</span></div>
-<div class="block">Validates whether a class is really a static class.<br>
-<br>A class is <i>static</i> when it has the following characteristics:
+<div class="member-signature"><span class="modifiers">protected final</span>&nbsp;<span class="return-type">boolean</span>&nbsp;<span class="element-name"><a href="../../../../src-html/org/tquadrat/foundation/testutil/TestBaseClass.html#line-464">validateAsStaticClass</a></span><wbr><span class="parameters">(<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Class.html" title="class or interface in java.lang" class="external-link">Class</a>&lt;?&gt;&nbsp;candidate)</span></div>
+<div class="block"><p>Validates whether a class is really a static class.</p>
+<p>A class is <i>static</i> when it has the following
+characteristics:</p>
 <ul>
-<li>The class is final.</li>
-<li>All methods are static.</li>
-<li>Only the default constructor may exist, this has to be private,
-and it has to throw an
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Error.html" title="class or interface in java.lang" class="external-link"><code>Error</code></a>
-on invocation.</li>
+    <li>The class is final.</li>
+    <li>All methods are static.</li>
+    <li>Only the default constructor may exist, this has to be private,
+    and it has to throw an
+    <a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Error.html" title="class or interface in java.lang" class="external-link"><code>Error</code></a>
+    on invocation.</li>
 </ul>
-If a test fails, the result is written to
-<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/System.html#out" title="class or interface in java.lang" class="external-link"><code>System.out</code></a>.<br>
-<br>The method will not check for the <code>&amp;#64;UtilityClass</code>
-annotation as this has only the retention level <code>SOURCE</code>.</div>
+<p>If a test fails, the result is written to
+<a href="https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/System.html#out" title="class or interface in java.lang" class="external-link"><code>System.out</code></a>.</p>
+<p>The method will not check for the <code>&amp;#64;UtilityClass</code>
+annotation as this has only the retention level <code>SOURCE</code>.</p></div>
 <dl class="notes">
 <dt>Parameters:</dt>
 <dd><code>candidate</code> - The class to inspect.</dd>

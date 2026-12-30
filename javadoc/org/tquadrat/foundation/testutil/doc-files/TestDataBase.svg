@@ -6,8 +6,8 @@
      xmlns:xlink="http://www.w3.org/1999/xlink"
      version='1.1'
      baseProfile='full'
-     width='529.000'
-     height='569.000'>
+     width='426.000'
+     height='558.000'>
     <defs>
         <style><![CDATA[
             line
@@ -118,8 +118,8 @@
         </marker>
         <clipPath id='ID000001'>
             <rect class='focusClass'
-                  height='139.000'
-                  width='454.000'
+                  height='128.000'
+                  width='340.000'
                   x='0.000'
                   y='8.000'/>
         </clipPath>
@@ -129,45 +129,43 @@
                    clip-path='url(#ID000001)'>
                     <rect x='0.000'
                           y='8.000'
-                          width='454.000'
-                          height='139.000'
+                          width='340.000'
+                          height='128.000'
                           class='focusClass'/>
                     <line x1='0.000'
                           y1='36.000'
-                          x2='454.000'
+                          x2='340.000'
                           y2='36.000'
                           class='separator'/>
-                    <text x='212.600'
+                    <text x='155.600'
                           y='21.000'
                           class='stereotype'>&#xAB;Type&#xBB;</text>
-                    <text x='191.000'
+                    <text x='134.000'
                           y='32.000'
                           class='abstract'>TestDataBase</text>
                     <line x1='0.000'
-                          y1='86.000'
-                          x2='454.000'
-                          y2='86.000'
+                          y1='75.000'
+                          x2='340.000'
+                          y2='75.000'
                           class='separator'/>
                     <text y='49.000'
-                          class='static final'>+ EMPTY_TestDataBase_ARRAY:org.tquadrat.foundation.testutil.TestDataBase[]</text>
-                    <text y='60.000'
                           class='final'>- m_Description:java.util.Optional&lt;java.lang.String&gt;</text>
-                    <text y='71.000'
+                    <text y='60.000'
                           class='final'>- m_Expected:java.util.Optional&lt;E&gt;</text>
-                    <text y='82.000'
+                    <text y='71.000'
                           class='static final'>- serialVersionUID:long</text>
                     <text x='5.000'
-                          y='99.000'># TestDataBase(expected:E)</text>
+                          y='88.000'># TestDataBase(expected:E)</text>
                     <text x='5.000'
-                          y='110.000'># TestDataBase(expected:E,description:java.lang.String)</text>
+                          y='99.000'># TestDataBase(expected:E,description:java.lang.String)</text>
                     <text x='5.000'
-                          y='121.000'>+ description():java.util.Optional&lt;java.lang.String&gt;</text>
+                          y='110.000'>+ description():java.util.Optional&lt;java.lang.String&gt;</text>
                     <text x='5.000'
-                          y='132.000'>+ expected():java.util.Optional&lt;E&gt;</text>
+                          y='121.000'>+ expected():java.util.Optional&lt;E&gt;</text>
                     <text x='5.000'
-                          y='143.000'>+ shouldFail():boolean</text>
+                          y='132.000'>+ shouldFail():boolean</text>
                 </g>
-                <g transform='translate(429.000 0.000)'>
+                <g transform='translate(315.000 0.000)'>
                     <rect x='0.000'
                           y='1.000'
                           width='50.000'
@@ -281,18 +279,18 @@
         </symbol>
     </defs>
     <path class='inheritance'
-          d='M227.000,305.000 c0.000,-93.000,-94.750,0.000,-94.750,-93.000 v-15'
+          d='M175.500,305.000 c0.000,-93.000,-28.500,0.000,-28.500,-93.000 v-15'
           marker-end='url(#inheritance)'/>
     <path class='implementation'
-          d='M277.000,305.000 c0.000,-203.000,119.750,0.000,119.750,-203.000 v-15'
+          d='M225.500,305.000 c0.000,-203.000,134.500,0.000,134.500,-203.000 v-15'
           marker-end='url(#implementation)'/>
-    <use x='10.250'
+    <use x='25.000'
          y='25.000'
          xlink:href='#java.lang.Object'/>
-    <use x='355.750'
+    <use x='319.000'
          y='25.000'
          xlink:href='#java.io.Serializable'/>
-    <use x='25.000'
+    <use x='30.500'
          y='297.000'
          xlink:href='#org.tquadrat.foundation.testutil.TestDataBase'/>
 </svg>

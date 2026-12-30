@@ -26,9 +26,9 @@ import java.util.Optional;
 import org.apiguardian.api.API;
 
 /**
- *  This class is meant as the base class for test data records.
+ *  <p>{@summary This class is meant as the base class for test data records.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: TestDataBase.java 1258 2026-06-04 18:33:06Z tquadrat $
  *  @since 0.1.0
  *
@@ -36,24 +36,15 @@ import org.apiguardian.api.API;
  *
  *  @UMLGraph.link
  */
-@SuppressWarnings( {"AbstractClassNeverImplemented", "AbstractClassWithoutAbstractMethods"} )
+@SuppressWarnings( {"AbstractClassNeverImplemented", "AbstractClassWithoutAbstractMethods", "SerializableDeserializableClassInSecureContext"} )
 @API( status = STABLE, since = "0.0.5" )
 public abstract class TestDataBase<E> implements Serializable
 {
-        /*-----------*\
-    ====** Constants **========================================================
-        \*-----------*/
-    /**
-     *  An empty array of {@code TestDataBase} objects.
-     */
-    @SuppressWarnings( "rawtypes" )
-    public static final TestDataBase [] EMPTY_TestDataBase_ARRAY = new TestDataBase [0];
-
         /*------------*\
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The optional description of the test.
+     *  <p>{@summary The optional description of the test.}</p>
      *
      *  @serial
      */
@@ -61,7 +52,7 @@ public abstract class TestDataBase<E> implements Serializable
     private final Optional<String> m_Description;
 
     /**
-     *  The expected result.
+     *  <p>{@summary The expected result.}</p>
      *
      *  @serial
      */
@@ -72,7 +63,8 @@ public abstract class TestDataBase<E> implements Serializable
     ====** Static Initialisations **===========================================
         \*------------------------*/
     /**
-     *  The serial version UID for objects of this class: {@value}.
+     *  <p>{@summary The serial version UID for objects of this class:
+     *  {@value}.}</p>
      *
      *  @hidden
      */
@@ -83,7 +75,7 @@ public abstract class TestDataBase<E> implements Serializable
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code TestDataBase} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  expected    The expected result for the test; if {@null}
      *      the test should fail.
@@ -91,7 +83,7 @@ public abstract class TestDataBase<E> implements Serializable
     protected TestDataBase( final E expected ) { this( expected, null ); }
 
     /**
-     *  Creates a new {@code TestDataBase} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  expected    The expected result for the test; if {@null}
      *      the test should fail.
@@ -107,7 +99,7 @@ public abstract class TestDataBase<E> implements Serializable
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Returns the description for the test.
+     *  <p>{@summary Returns the description for the test.}</p>
      *
      *  @return An instance of
      *      {@link Optional}
@@ -116,8 +108,8 @@ public abstract class TestDataBase<E> implements Serializable
     public final Optional<String> description() { return m_Description; }
 
     /**
-     *  Returns the expected result for the test. An empty return value
-     *  indicates that the test should fail.
+     *  <p>{@summary Returns the expected result for the test.} An empty return
+     *  value indicates that the test should fail.</p>
      *
      *  @return An instance of
      *      {@link Optional}
@@ -126,7 +118,7 @@ public abstract class TestDataBase<E> implements Serializable
     public final Optional<E> expected() { return m_Expected; }
 
     /**
-     *  Indicates whether the test should fail.
+     *  <p>{@summary Indicates whether the test should fail.}</p>
      *
      *  @return {@true} if the test should fail, {@false} if it
      *      should be successful.

@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- *  Copyright © 2002-2023 by Thomas Thrien.
+ *  Copyright © 2002-2026 by Thomas Thrien.
  *  All Rights Reserved.
  * ============================================================================
  *  Licensed to the public under the agreements of the GNU Lesser General Public
@@ -28,11 +28,11 @@ import java.util.ResourceBundle;
 import org.apiguardian.api.API;
 
 /**
- *  A simple implementation of
+ *  <p>{@summary A simple implementation of
  *  {@link ResourceBundle}
- *  for testing purposes.
+ *  for testing purposes.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: ResourceBundleImpl.java 1074 2023-10-02 12:05:06Z tquadrat $
  *  @since 0.0.1
  */
@@ -44,7 +44,7 @@ public class ResourceBundleImpl extends ResourceBundle
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The values.
+     *  <p>{@summary The values.}</p>
      */
     private final Map<String,Object> m_Texts;
 
@@ -52,7 +52,7 @@ public class ResourceBundleImpl extends ResourceBundle
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code ResourceBundleImpl} instance.
+     *  <p>{@summary {@constructor}}</p>
      *
      *  @param  texts   The texts.
      */

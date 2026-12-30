@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * Copyright © 2002-2024 by Thomas Thrien.
+ * Copyright © 2002-2026 by Thomas Thrien.
  * All Rights Reserved.
  * ============================================================================
  *
@@ -33,25 +33,28 @@ import static org.apiguardian.api.API.Status.STABLE;
 
 import java.lang.reflect.Array;
 import java.util.Arrays;
+import java.util.Calendar;
 import java.util.Collection;
+import java.util.Date;
 import java.util.Enumeration;
 import java.util.HashSet;
 import java.util.Map;
+import java.util.Objects;
 import java.util.Set;
 import java.util.stream.Stream;
 
 import org.apiguardian.api.API;
 
 /**
- *  Some methods that are useful in the context of testing.
+ *  <p>{@summary Some methods that are useful in the context of testing.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: TestUtils.java 1258 2026-06-04 18:33:06Z tquadrat $
  *  @since 0.1.0
  *
  *  @UMLGraph.link
  */
-@SuppressWarnings( {"UtilityClass", "UtilityClassCanBeEnum", "MethodCanBeVariableArityMethod", "UseOfObsoleteDateTimeApi"} )
+@SuppressWarnings( {"UtilityClass", "UtilityClassCanBeEnum", "MethodCanBeVariableArityMethod", "UseOfObsoleteDateTimeApi", "ClassNamePrefixedWithPackageName"} )
 @API( status = STABLE, since = "0.0.5" )
 public final class TestUtils
 {
@@ -59,8 +62,8 @@ public final class TestUtils
     ====** Constants **========================================================
         \*-----------*/
     /**
-     *  The system property for the code of country for the current user:
-     *  {@value}.
+     *  <p>{@summary The system property for the code of country for the
+     *  current user: {@value}.}</p>
      */
     @API( status = STABLE, since = "0.0.5" )
     public static final String PROPERTY_USER_COUNTRY = "user.country";
@@ -69,7 +72,8 @@ public final class TestUtils
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The flag that tracks the assertion on/off status for this package.
+     *  <p>{@summary The flag that tracks the assertion on/off status for this
+     *  package.}</p>
      */
     private static boolean m_AssertionOn;
 
@@ -77,21 +81,21 @@ public final class TestUtils
     ====** Static Initialisations **===========================================
         \*------------------------*/
     /**
-     *  The empty string.
+     *  <p>{@summary The empty string.}</p>
      */
     @API( status = STABLE, since = "0.0.5" )
     public static final String EMPTY_STRING = "";
 
     /**
-     *  An empty array of
+     *  <p>{@summary An empty array of
      *  {@link String}
-     *  instances.
+     *  instances.}</p>
      */
     @API( status = STABLE, since = "0.0.5" )
     public static final String [] EMPTY_String_ARRAY = new String [0];
 
     /**
-     *  A String containing the sequence &quot;null&quot;.
+     *  <p>{@summary A String containing the sequence &quot;null&quot;.}</p>
      */
     /*
      * The cast is required because if omitted, String.valueOf( char [] ) would
@@ -117,7 +121,7 @@ public final class TestUtils
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  No instance allowed for this class.
+     *  <p>{@summary {@noInstance}}</p>
      */
     private TestUtils() { /* Just exists */ }
 
@@ -125,7 +129,7 @@ public final class TestUtils
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  Returns all threads that are currently alive.
+     *  <p>{@summary Returns all threads that are currently alive.}</p>
      *
      *  @return The living threads.
      */
@@ -139,14 +143,14 @@ public final class TestUtils
     }   //  getLiveThreads()
 
     /**
-     *  Checks whether JDK assertion is currently activated, meaning that the
-     *  program was started with the command line flags {@code -ea} or
-     *  {@code -enableassertions}. If assertions are activated for some
-     *  selected packages only and {@code org.tquadrat.test} is not amongst
-     *  these, or {@code org.tquadrat.test} is explicitly disabled with
+     *  <p>{@summary Checks whether JDK assertion is currently activated,
+     *  meaning that the program was started with the command line flags
+     *  {@code -ea} or {@code -enableassertions}.} If assertions are activated
+     *  for some selected packages only and {@code org.tquadrat.test} is not
+     *  amongst these, or {@code org.tquadrat.test} is explicitly disabled with
      *  {@code -da} or {@code -disableassertions}, this method will return
      *  {@false}. But even it may return {@true}, it is possible that
-     *  assertions are still not activated for some packages.
+     *  assertions are still not activated for some (other) packages.</p>
      *
      *  @return {@true} if assertions are activated for the
      *      package {@code org.tquadrat.foundation.test} and hopefully also for
@@ -156,7 +160,8 @@ public final class TestUtils
     public static final boolean isAssertionOn() { return m_AssertionOn; }
 
     /**
-     *  Tests if the given String is {@null} or the empty String.
+     *  <p>{@summary Tests if the given String is {@null} or the empty
+     *  String.}</p>
      *
      *  @param  input   The String to test.
      *  @return {@true} if the given String reference is
@@ -168,8 +173,8 @@ public final class TestUtils
     public static final boolean isEmpty( final CharSequence input ) { return isNull( input ) || input.isEmpty(); }
 
     /**
-     *  Tests if the given String is {@null}, the empty String, or just
-     *  containing whitespace.
+     *  <p>{@summary Tests if the given String is {@null}, the empty String, or
+     *  just containing whitespace.}</p>
      *
      *  @param  input   The String to test.
      *  @return {@true} if the given String reference is not
@@ -189,8 +194,8 @@ public final class TestUtils
     }   //  isEmptyOrBlank()
 
     /**
-     *  Tests if the given String is not {@null} and not the empty
-     *  String.
+     *  <p>{@summary Tests if the given String is not {@null} and not the empty
+     *  String.}</p>
      *
      *  @param  input   The String to test.
      *  @return {@true} if the given String reference is not
@@ -202,8 +207,9 @@ public final class TestUtils
     public static final boolean isNotEmpty( final CharSequence input ) { return nonNull( input ) && !input.isEmpty(); }
 
     /**
-     *  Tests if the given String is not {@null}, not the empty String,
-     *  and that it contains other characters than just whitespace.
+     *  <p>{@summary Tests if the given String is not {@null}, not the empty
+     *  String, and that it contains other characters than just
+     *  whitespace.}</p>
      *
      *  @param  input   The String to test.
      *  @return {@true} if the given String reference is not
@@ -224,29 +230,29 @@ public final class TestUtils
     }   //  isNotEmptyOrBlank()
 
     /**
-     *  This method uses reflection to determine if the two objects are
-     *  equal.<br>
-     *  <br>It uses
+     *  <p>{@summary This method uses reflection to determine if the two objects
+     *  are equal.}</p>
+     *  <p>It uses
      *  {@link java.lang.reflect.AccessibleObject#setAccessible(boolean)}
      *  to gain access to private fields. This means that it will throw a
      *  security exception if run under a security manager, if the permissions
      *  are not set up correctly. It is also not as efficient as testing
-     *  explicitly.<br>
-     *  <br>Transient members will be not be tested, as they are likely derived
-     *  fields, and not part of the value of the object instance.<br>
-     *  <br>Static fields will not be tested. Superclass fields will be
-     *  included.
+     *  explicitly.</p>
+     *  <p>Transient members will be not be tested, as they are likely derived
+     *  fields, and not part of the value of the object instance.</p>
+     *  <p>Static fields will not be tested. Superclass fields will be
+     *  included.</p>
      *
      *  @param  lhs <code>this</code> object.
      *  @param  rhs The other object
-     *  @return {@true} if the two objects have tested equals,
+     *  @return {@true} if the two objects have tested to be equal,
      *      {@false} otherwise.
      *
-     *  @extauthor Apache Software Foundation
-     *  @extauthor Steve Downey - steve.downey@netfolio.com
-     *  @extauthor Gary Gregory
-     *  @extauthor Pete Gieser
-     *  @extauthor Arun Mammen Thomas
+     *  @author Apache Software Foundation
+     *  @author Steve Downey - steve.downey@netfolio.com
+     *  @author Gary Gregory
+     *  @author Pete Gieser
+     *  @author Arun Mammen Thomas
      *  @modified Thomas Thrien - thomas.thrien@tquadrat.org
      */
     @SuppressWarnings( "BooleanMethodNameMustStartWithQuestion" )
@@ -257,18 +263,18 @@ public final class TestUtils
     }   //  reflectionEquals()
 
     /**
-     *  This method uses reflection to determine if the two objects are
-     *  equal.<br>
-     *  <br>It uses
+     *  <p>{@summary This method uses reflection to determine if the two given
+     *  objects are equal.}</p>
+     *  <p>It uses
      *  {@link java.lang.reflect.AccessibleObject#setAccessible(boolean)}
      *  to gain access to private fields. This means that it will throw a
      *  security exception if run under a security manager and the permissions
      *  are not set up correctly. It is also not as efficient as testing
-     *  explicitly.<br>
-     *  <br>Transient members will be not be tested, as they are likely derived
-     *  fields, and not part of the value of the object instance.<br>
-     *  <br>Static fields will not be tested. Superclass fields will be
-     *  included.
+     *  explicitly.</p>
+     *  <p>Transient members will be not be tested, as they are likely derived
+     *  fields, and not part of the value of the object instance.</p>
+     *  <p>Static fields will not be tested. Superclass fields will be
+     *  included.</p>
      *
      *  @param  lhs <code>this</code> object.
      *  @param  rhs The other object
@@ -278,11 +284,11 @@ public final class TestUtils
      *  @return {@true} if the two objects have tested equals,
      *      {@false} otherwise.
      *
-     *  @extauthor Apache Software Foundation
-     *  @extauthor Steve Downey - steve.downey@netfolio.com
-     *  @extauthor Gary Gregory
-     *  @extauthor Pete Gieser
-     *  @extauthor Arun Mammen Thomas
+     *  @author Apache Software Foundation
+     *  @author Steve Downey - steve.downey@netfolio.com
+     *  @author Gary Gregory
+     *  @author Pete Gieser
+     *  @author Arun Mammen Thomas
      *  @modified Thomas Thrien - thomas.thrien@tquadrat.org
      */
     @SuppressWarnings( "BooleanMethodNameMustStartWithQuestion" )
@@ -293,18 +299,18 @@ public final class TestUtils
     }   //  reflectionEquals()
 
     /**
-     *  This method uses reflection to determine if the two objects are
-     *  equal.<br>
-     *  <br>It uses
+     *  <p>{@summary This method uses reflection to determine if the two given
+     *  objects are equal.}</p>
+     *  <p>It uses
      *  {@link java.lang.reflect.AccessibleObject#setAccessible(boolean)}
      *  to gain access to private fields. This means that it will throw a
      *  security exception if run under a security manager, if the permissions
      *  are not set up correctly. It is also not as efficient as testing
-     *  explicitly.<br>
-     *  <br>Transient members will be not be tested, as they are likely derived
-     *  fields, and not part of the value of the object instance.<br>
-     *  <br>Static fields will not be tested. Superclass fields will be
-     *  included.
+     *  explicitly.</p>
+     *  <p>Transient members will be not be tested, as they are likely derived
+     *  fields, and not part of the value of the object instance.</p>
+     *  <p>Static fields will not be tested. Superclass fields will be
+     *  included.</p>
      *
      *  @param  lhs <code>this</code> object.
      *  @param  rhs The other object
@@ -313,11 +319,11 @@ public final class TestUtils
      *  @return {@true} if the two objects have tested equals,
      *      {@false} otherwise.
      *
-     *  @extauthor Apache Software Foundation
-     *  @extauthor Steve Downey - steve.downey@netfolio.com
-     *  @extauthor Gary Gregory
-     *  @extauthor Pete Gieser
-     *  @extauthor Arun Mammen Thomas
+     *  @author Apache Software Foundation
+     *  @author Steve Downey - steve.downey@netfolio.com
+     *  @author Gary Gregory
+     *  @author Pete Gieser
+     *  @author Arun Mammen Thomas
      *  @modified Thomas Thrien - thomas.thrien@tquadrat.org
      */
     @SuppressWarnings( "BooleanMethodNameMustStartWithQuestion" )
@@ -328,20 +334,20 @@ public final class TestUtils
     }   //  reflectionEquals()
 
     /**
-     *  This method uses reflection to determine if the two objects are
-     *  equal.<br>
-     *  <br>It uses
+     *  <p>{@summary This method uses reflection to determine if the two given
+     *  objects are equal.}</p>
+     *  <p>It uses
      *  {@link java.lang.reflect.AccessibleObject#setAccessible(boolean)}
      *  to gain access to private fields. This means that it will throw a
      *  security exception if run under a security manager, if the permissions
      *  are not set up correctly. It is also not as efficient as testing
-     *  explicitly.<br>
-     *  <br>If the <code>testTransients</code> parameter is set to
+     *  explicitly.</p>
+     *  <p>If the <code>testTransients</code> parameter is set to
      *  {@true}, transient members will be tested, otherwise they are
      *  ignored, as they are likely derived fields, and not part of the value
-     *  of the object instance.<br>
-     *  <br>Static fields will not be tested. Superclass fields will be
-     *  included.
+     *  of the object instance.</p>
+     *  <p>Static fields will not be tested. Superclass fields will be
+     *  included.</p>
      *
      *  @param  lhs <code>this</code> object.
      *  @param  rhs The other object
@@ -350,11 +356,11 @@ public final class TestUtils
      *  @return {@true} if the two objects have tested equals,
      *      {@false} otherwise.
      *
-     *  @extauthor Apache Software Foundation
-     *  @extauthor Steve Downey - steve.downey@netfolio.com
-     *  @extauthor Gary Gregory
-     *  @extauthor Pete Gieser
-     *  @extauthor Arun Mammen Thomas
+     *  @author Apache Software Foundation
+     *  @author Steve Downey - steve.downey@netfolio.com
+     *  @author Gary Gregory
+     *  @author Pete Gieser
+     *  @author Arun Mammen Thomas
      *  @modified Thomas Thrien - thomas.thrien@tquadrat.org
      */
     @SuppressWarnings( "BooleanMethodNameMustStartWithQuestion" )
@@ -365,22 +371,22 @@ public final class TestUtils
     }   //  reflectionEquals()
 
     /**
-     *  This method uses reflection to determine if the two objects are
-     *  equal.<br>
-     *  <br>It uses
+     *  <p>{@summary This method uses reflection to determine if the two given
+     *  objects are equal.}</p>
+     *  <p>It uses
      *  {@link java.lang.reflect.AccessibleObject#setAccessible(boolean)}
      *  to gain access to private fields. This means that it will throw a
      *  security exception if run under a security manager, if the permissions
      *  are not set up correctly. It is also not as efficient as testing
-     *  explicitly.<br>
-     *  <br>If the <code>testTransients</code> parameter is set to
+     *  explicitly.</p>
+     *  <p>If the <code>testTransients</code> parameter is set to
      *  {@true}, transient members will be tested, otherwise they are
      *  ignored, as they are likely derived fields, and not part of the value
-     *  of the object instance.<br>
-     *  <br>Static fields will not be tested. Superclass fields will be
+     *  of the object instance.</p>
+     *  <p>Static fields will not be tested. Superclass fields will be
      *  appended up to and including the specified superclass. A {@null}
      *  superclass is treated as
-     *  {@link java.lang.Object}.
+     *  {@link java.lang.Object}.</p>
      *
      *  @param  lhs <code>this</code> object.
      *  @param  rhs The other object
@@ -391,11 +397,11 @@ public final class TestUtils
      *  @return {@true} if the two objects have tested equals,
      *      {@false} otherwise.
      *
-     *  @extauthor Apache Software Foundation
-     *  @extauthor Steve Downey - steve.downey@netfolio.com
-     *  @extauthor Gary Gregory
-     *  @extauthor Pete Gieser
-     *  @extauthor Arun Mammen Thomas
+     *  @author Apache Software Foundation
+     *  @author Steve Downey - steve.downey@netfolio.com
+     *  @author Gary Gregory
+     *  @author Pete Gieser
+     *  @author Arun Mammen Thomas
      *  @modified Thomas Thrien - thomas.thrien@tquadrat.org
      */
     @SuppressWarnings( "BooleanMethodNameMustStartWithQuestion" )
@@ -406,22 +412,22 @@ public final class TestUtils
     }   //  reflectionEquals()
 
     /**
-     *  This method uses reflection to determine if the two objects are
-     *  equal.<br>
-     *  <br>It uses
+     *  <p>{@summary This method uses reflection to determine if the two given
+     *  objects are equal.}</p>
+     *  <p>It uses
      *  {@link java.lang.reflect.AccessibleObject#setAccessible(boolean)}
      *  to gain access to private fields. This means that it will throw a
      *  security exception if run under a security manager, if the permissions
      *  are not set up correctly. It is also not as efficient as testing
-     *  explicitly.<br>
-     *  <br>If the <code>testTransients</code> parameter is set to
+     *  explicitly.</p>
+     *  <p>If the <code>testTransients</code> parameter is set to
      *  {@true}, transient members will be tested, otherwise they are
      *  ignored, as they are likely derived fields, and not part of the value
-     *  of the object instance.<br>
-     *  <br>Static fields will not be tested. Superclass fields will be
+     *  of the object instance.</p>
+     *  <p>Static fields will not be tested. Superclass fields will be
      *  appended up to and including the specified superclass. A {@null}
      *  superclass is treated as
-     *  {@link java.lang.Object}.
+     *  {@link java.lang.Object}.</p>
      *
      *  @param  lhs <code>this</code> object.
      *  @param  rhs The other object
@@ -434,11 +440,11 @@ public final class TestUtils
      *  @return {@true} if the two objects have tested equals,
      *      {@false} otherwise.
      *
-     *  @extauthor Apache Software Foundation
-     *  @extauthor Steve Downey - steve.downey@netfolio.com
-     *  @extauthor Gary Gregory
-     *  @extauthor Pete Gieser
-     *  @extauthor Arun Mammen Thomas
+     *  @author Apache Software Foundation
+     *  @author Steve Downey - steve.downey@netfolio.com
+     *  @author Gary Gregory
+     *  @author Pete Gieser
+     *  @author Arun Mammen Thomas
      *  @modified Thomas Thrien - thomas.thrien@tquadrat.org
      */
     @SuppressWarnings( {"BooleanMethodNameMustStartWithQuestion", "OverlyComplexMethod"} )
@@ -489,7 +495,7 @@ public final class TestUtils
                         retValue = testReflective( lhs, rhs, testClass, testTransients, excluded );
                     }
                 }
-                catch( final IllegalArgumentException ignored )
+                catch( final IllegalArgumentException _ )
                 {
                     /*
                      * In this case, we tried to test a subclass vs. a
@@ -509,12 +515,12 @@ public final class TestUtils
     }   //  reflectionEquals()
 
     /**
-     *  Checks if the given value {@code a} is {@null} and throws
+     *  <p>{@summary Checks if the given value {@code a} is {@null} and throws
      *  a
      *  {@link NullPointerException}
      *  if it is {@null}; calls
      *  {@link java.util.Objects#requireNonNull(Object)}
-     *  internally.
+     *  internally.}</p>
      *
      *  @param  <T> The type of the value to check.
      *  @param  a   The value to check.
@@ -525,12 +531,12 @@ public final class TestUtils
     public static final <T> T requireNonNull( final T a ) { return java.util.Objects.requireNonNull( a ); }
 
     /**
-     *  Checks if the given value {@code a} is {@null} and throws
+     *  <p>{@summary Checks if the given value {@code a} is {@null} and throws
      *  a
      *  {@link NullPointerException}
-     *  with the specified message if it is {@null}. Calls
-     *  {@link java.util.Objects#requireNonNull(Object, String)}
-     *  internally.
+     *  with the specified message if it is {@null}.} Calls
+     *  {@link Objects#requireNonNull(Object, String)}
+     *  internally.</p>
      *
      *  @param  <T> The type of the value to check.
      *  @param  a   The value to check.
@@ -542,10 +548,10 @@ public final class TestUtils
     public static final <T> T requireNonNull( final T a, final String message ) { return java.util.Objects.requireNonNull( a, message ); }
 
     /**
-     *  Checks if the given argument {@code a} is {@null} and throws
-     *  a
+     *  <p>{@summary Checks if the given argument {@code a} is {@null} and
+     *  throws a
      *  {@link NullPointerException}
-     *  if it is {@null}.
+     *  if it is {@null}.}</p>
      *
      *  @param  <T> The type of the argument to check.
      *  @param  a   The argument to check.
@@ -578,31 +584,31 @@ public final class TestUtils
     }   //  requireNonNullArgument()
 
     /**
-     *  Checks if the given argument {@code a} is {@null} or empty
+     *  <p>{@summary Checks if the given argument {@code a} is {@null} or empty
      *  and throws a
      *  {@link NullPointerException}
      *  if it is {@null}, or a
      *  {@link IllegalArgumentException}
-     *  if it is empty.<br>
-     *  <br>Only Strings, arrays,
-     *  {@link java.util.Collection}s, and
-     *  {@link java.util.Map}s
-     *  will be checked on being empty.<br>
-     *  <br>Because the interface
-     *  {@link java.util.Enumeration}
+     *  if it is empty.}</p>
+     *  <p>Only Strings, arrays,
+     *  {@link Collection}s, and
+     *  {@link Map}s
+     *  will be checked on being empty.</p>
+     *  <p>Because the interface
+     *  {@link Enumeration}
      *  does not provide an API for the check on emptiness
-     *  ({@link java.util.Enumeration#hasMoreElements() hasMoreElements()}
+     *  ({@link Enumeration#hasMoreElements() hasMoreElements()}
      *  will return {@false} after all elements have been taken from
      *  the {@code Enumeration} instance), the result for arguments of this
-     *  type has to be taken with caution.<br>
-     *  <br>For instances of
-     *  {@link java.util.stream.Stream},
+     *  type has to be taken with caution.</p>
+     *  <p>For instances of
+     *  {@link Stream},
      *  the method
-     *  {@link java.util.stream.Stream#findAny()}
+     *  {@link Stream#findAny()}
      *  is used to determine if the stream has elements. Using
-     *  {@link java.util.stream.Stream#count() count()}
+     *  {@link Stream#count() count()}
      *  may have negative impact on performance if the argument has a large
-     *  amount of elements.
+     *  amount of elements.</p>
      *
      *  @param  <T> The type of the argument to check.
      *  @param  a   The argument to check; may be {@null}.
@@ -683,7 +689,7 @@ public final class TestUtils
     }   //  requireNotEmptyArgument()
 
     /**
-     *  Tests the fields on the given instances on equal.
+     *  <p>{@summary Tests the fields on the given instances on equal.}</p>
      *
      *  @param  lhs The left-hand object.
      *  @param  rhs The right-hand object.
@@ -694,7 +700,7 @@ public final class TestUtils
      *  @return {@true} if all relevant fields are equal,
      *      {@false} otherwise.
      */
-    @SuppressWarnings( "OverlyComplexBooleanExpression" )
+    @SuppressWarnings( {"OverlyComplexBooleanExpression", "BooleanMethodNameMustStartWithQuestion"} )
     private static boolean testReflective( final Object lhs, final Object rhs, final Class<?> testClass, final boolean useTransients, final Collection<String> excludeFields )
     {
         final var fields = testClass.getDeclaredFields();
@@ -731,21 +737,21 @@ public final class TestUtils
     }   //  testReflective()
 
     /**
-     *  Converts the given argument {@code object} into a
+     *  <p>{@summary Converts the given argument {@code object} into a
      *  {@link String},
      *  usually by calling its
      *  {@link Object#toString() toString()}
-     *  method. If the value of the argument is {@null}, the text
+     *  method.} If the value of the argument is {@null}, the text
      *  &quot;null&quot; will be returned instead. Arrays will be
      *  converted to a string through calling the respective {@code toString()}
      *  method from
-     *  {@link java.util.Arrays}
+     *  {@link Arrays}
      *  (this distinguishes this implementation from
      *  {link java.util.Objects#toString(Object, String)}).
      *  Values of type
-     *  {@link java.util.Date} or
-     *  {@link java.util.Calendar}
-     *  will be translated based on the default locale - whatever that is.
+     *  {@link Date} or
+     *  {@link Calendar}
+     *  will be translated based on the default locale - whatever that is.</p>
      *
      *  @param  object  The object; may be {@null}.
      *  @return The object's string representation.
@@ -770,21 +776,21 @@ public final class TestUtils
     }   //  toString()
 
     /**
-     *  Converts the given argument {@code object} into a
+     *  <p>{@summary Converts the given argument {@code object} into a
      *  {@link String},
      *  usually by calling its
      *  {@link Object#toString() toString()}
-     *  method. If the value of the argument is {@null}, the text
+     *  method.} If the value of the argument is {@null}, the text
      *  provided as the {@code nullDefault} argument will be returned instead.
      *  Arrays will be converted to a string through calling the respective
      *  {@code toString()} method from
-     *  {@link java.util.Arrays}
+     *  {@link Arrays}
      *  (this distinguishes this implementation from
      *  {link java.util.Objects#toString(Object, String)}).
      *  Values of type
-     *  {@link java.util.Date} or
-     *  {@link java.util.Calendar}
-     *  will be translated based on the default locale - whatever that is.
+     *  {@link Date} or
+     *  {@link Calendar}
+     *  will be translated based on the default locale - whatever that is.</p>
      *
      *  @param  object  The object; may be {@null}.
      *  @param  nullDefault The text that should be returned if {@code object}

@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * Copyright © 2002-2025 by Thomas Thrien.
+ * Copyright © 2002-2026 by Thomas Thrien.
  * All Rights Reserved.
  * ============================================================================
  * Licensed to the public under the agreements of the GNU Lesser General Public
@@ -61,9 +61,9 @@ import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
 
 /**
- *  A base class for JUnit test classes.
+ *  <p>{@summary A base class for JUnit test classes.}</p>
  *
- *  @extauthor Thomas Thrien - thomas.thrien@tquadrat.org
+ *  @author Thomas Thrien - thomas.thrien@tquadrat.org
  *  @version $Id: TestBaseClass.java 1258 2026-06-04 18:33:06Z tquadrat $
  *  @since 0.0.5
  *
@@ -77,20 +77,32 @@ public abstract class TestBaseClass extends EasyMockSupport
     ====** Constants **========================================================
         \*-----------*/
     /**
-     *  The message for an exception that was not thrown: {@value}.
+     *  {@summary The message for an exception that was not thrown: {@value}.}
+     *
+     *  @deprecated No longer used when {@code assertThrows()} is used for the
+     *      tests regarding the exceptions.
      */
+    @Deprecated( since = "0.25.18", forRemoval = true )
     @SuppressWarnings( "ConstantDeclaredInAbstractClass" )
     public static final String MSG_ExceptionNotThrown = "Expected Exception '%s' was not thrown";
 
     /**
      *  The message for an unexpected exception that was thrown: {@value}.
+     *
+     *  @deprecated No longer used when {@code assertThrows()} is used for the
+     *      tests regarding the exceptions.
      */
+    @Deprecated( since = "0.25.18", forRemoval = true )
     @SuppressWarnings( "ConstantDeclaredInAbstractClass" )
     public static final String MSG_ExceptionThrown = "Unexpected Exception '%s' was thrown";
 
     /**
      *  The message that another than the expected exception was thrown: {@value}.
+     *
+     *  @deprecated No longer used when {@code assertThrows()} is used for the
+     *      tests regarding the exceptions.
      */
+    @Deprecated( since = "0.25.18", forRemoval = true )
     @SuppressWarnings( "ConstantDeclaredInAbstractClass" )
     public static final String MSG_WrongExceptionThrown = "Wrong Exception type; caught '%2$s' but '%1$s' was expected";
 
@@ -98,55 +110,55 @@ public abstract class TestBaseClass extends EasyMockSupport
     ====** Attributes **=======================================================
         \*------------*/
     /**
-     *  The default error output stream.
+     *  <p>{@summary The default error output stream.}</p>
      */
     private PrintStream m_DefaultErrorStream;
 
     /**
-     *  The default input stream.
+     *  <p>{@summary The default input stream.}</p>
      */
     private InputStream m_DefaultInputStream;
 
     /**
-     *  The default
-     *  {@link Locale}.
+     *  <p>{@summary The default
+     *  {@link Locale}.}</p>
      */
     private Locale m_DefaultLocale;
 
     /**
-     *  The default output stream.
+     *  <p>{@summary The default output stream.}</p>
      */
     private PrintStream m_DefaultOutputStream;
 
     /**
-     *  The default
-     *  {@link TimeZone}.
+     *  <p>{@summary The default
+     *  {@link TimeZone}.}</p>
      */
     @SuppressWarnings( "UseOfObsoleteDateTimeApi" )
     private TimeZone m_DefaultTimeZone;
 
     /**
-     *  The default
-     *  {@link ZoneId}.
+     *  <p>{@summary The default
+     *  {@link ZoneId}.}</p>
      */
     @SuppressWarnings( {"FieldCanBeLocal", "unused"} )
     private ZoneId m_DefaultZoneId;
 
     /**
-     *  Threads that are alive before the test is started.
+     *  <p>{@summary Threads that are alive before the test is started.}</p>
      */
     private Collection<Thread> m_LiveThreadsBeforeSetup = null;
 
     /**
-     *  Flag that controls whether the test regarding additional threads will
-     *  be performed or not.
+     *  <p>{@summary Flag that controls whether the test regarding additional
+     *  threads will be performed or not.}</p>
      *
      *  @see #assertThatThereAreNoMoreLiveThreadsThanBeforeSetup()
      */
     private boolean m_SkipThreadTest = false;
 
     /**
-     *  The system properties.
+     *  <p>{@summary The system properties.}</p>
      */
     @SuppressWarnings( {"StaticCollection", "StaticVariableMayNotBeInitialized"} )
     private static Properties m_SystemProperties;
@@ -155,7 +167,7 @@ public abstract class TestBaseClass extends EasyMockSupport
     ====** Constructors **=====================================================
         \*--------------*/
     /**
-     *  Creates a new {@code TestBaseClass} instance.
+     *  <p>{@summary {@constructor}}</p>
      */
     protected TestBaseClass()
     {
@@ -166,19 +178,19 @@ public abstract class TestBaseClass extends EasyMockSupport
     ====** Methods **==========================================================
         \*---------*/
     /**
-     *  As the name of the method indicates, it asserts that the JDK assertions
-     *  are enabled.<br>
-     *  <br>The method uses
+     *  <p>{@summary As the name of the method indicates, it asserts that the
+     *  JDK assertions are enabled.}</p>
+     *  <p>The method uses
      *  {@link TestUtils#isAssertionOn()} to check whether JDK assertion is
      *  currently activated, meaning that the program was started with the
-     *  command line flags {@code -ea} or {@code -enableassertions}.<br>
-     *  <br>Unfortunately, it is possible to activate assertions for some
+     *  command line flags {@code -ea} or {@code -enableassertions}.</p>
+     *  <p>Unfortunately, it is possible to activate assertions for some
      *  selected packages only (and {@code org.tquadrat.test} may not be
      *  amongst these), or {@code org.tquadrat.test} is explicitly disabled
      *  with {@code -da} or {@code -disableassertions} (or – most mean! –
-     *  assertions are <i>only</i> activated for {@code org.tquadrat.test}}.
+     *  assertions are <i>only</i> activated for {@code org.tquadrat.test})}.
      *  Therefore, the outcome of this method will not guarantee for one
-     *  hundred percent that assertion are always thrown where necessary.
+     *  hundred per cent that assertion are always thrown where necessary.</p>
      *
      *  @see TestUtils#isAssertionOn()
      */
@@ -192,13 +204,14 @@ public abstract class TestBaseClass extends EasyMockSupport
     }   //  assertThatJDKAssertionAreEnabled()
 
     /**
-     *  As the name of the method indicates, it asserts that the system
-     *  properties were not modified.
+     *  <p>{@summary As the name of the method indicates, it asserts that the
+     *  system properties were not modified.}</p>
      */
     @AfterEach
-    @SuppressWarnings( "static-method" )
+    @SuppressWarnings( {"static-method", "NewMethodNamingConvention"} )
     protected final void assertThatSystemPropertiesWereNotChanged()
     {
+        @SuppressWarnings( "AccessOfSystemProperties" )
         final var currentProperties = getProperties();
         final Collection<String> names = new HashSet<>( currentProperties.stringPropertyNames() );
         if( currentProperties.size() < m_SystemProperties.size() )
@@ -230,9 +243,10 @@ public abstract class TestBaseClass extends EasyMockSupport
     }   //  assertThatSystemPropertiesWereNotChanged()
 
     /**
-     *  As the name of the method indicates, it asserts that there are no more
-     *  living threads than there had been before setup.
+     *  <p>{@summary As the name of the method indicates, it asserts that there
+     *  are no more living threads than there had been before setup.}</p>
      */
+    @SuppressWarnings( "NewMethodNamingConvention" )
     @AfterEach
     protected final void assertThatThereAreNoMoreLiveThreadsThanBeforeSetup()
     {
@@ -271,22 +285,22 @@ public abstract class TestBaseClass extends EasyMockSupport
     }   //  assertThatThereAreNoMoreLiveThreadsThanBeforeSetup()
 
     /**
-     *  Returns the default error stream.
+     *  <p>{@summary Returns the default error stream.}</p>
      *
      *  @return The default error stream.
      */
     protected final PrintStream getDefaultErrorStream() { return m_DefaultErrorStream; }
 
     /**
-     *  Returns the default output stream.
+     *  <p>{@summary Returns the default output stream.}</p>
      *
      *  @return The default output stream.
      */
     protected final PrintStream getDefaultOutputStream() { return m_DefaultOutputStream; }
 
     /**
-     *  Checks whether the machine, that runs the current test, has network
-     *  configured.
+     *  <p>{@summary Checks whether the machine, that runs the current test,
+     *  has network configured.}</p>
      *
      *  @return {@true} if the current machine has a network configured,
      *      {@false} otherwise.
@@ -309,7 +323,8 @@ public abstract class TestBaseClass extends EasyMockSupport
     }   //  hasNetwork()
 
     /**
-     *  References to all currently running threads will be stored.
+     *  <p>{@summary References to all currently running threads will be
+     *  stored.}</p>
      *
      *  @see #m_LiveThreadsBeforeSetup
      *  @see #assertThatThereAreNoMoreLiveThreadsThanBeforeSetup()
@@ -321,11 +336,11 @@ public abstract class TestBaseClass extends EasyMockSupport
     }   //  obtainLiveThreads()
 
     /**
-     *  Resets the default settings for
+     *  <p>{@summary Resets the default settings for
      *  {@link Locale},
      *  {@link java.util.TimeZone},
      *  and
-     *  {@link java.time.ZoneId}.
+     *  {@link java.time.ZoneId}.}</p>
      *
      *  @see Locale#setDefault(Locale)
      *  @see TimeZone#setDefault(TimeZone)
@@ -340,7 +355,7 @@ public abstract class TestBaseClass extends EasyMockSupport
     }   //  resetDefaultSettings()
 
     /**
-     *  Resets the default streams.
+     *  <p>{@summary Resets the default streams.}</p>
      */
     @AfterEach
     protected final void resetDefaultStreams()
@@ -351,17 +366,17 @@ public abstract class TestBaseClass extends EasyMockSupport
     }   //  resetDefaultStreams()
 
     /**
-     *  Resets the thread test flag.
+     *  <p>{@summary Resets the thread test flag.}</p>
      */
     @BeforeEach
     protected final void resetSkipThreadTest() { m_SkipThreadTest = false; }
 
     /**
-     *  Saves the default settings for
+     *  <p>{@summary Saves the default settings for
      *  {@link Locale},
      *  {@link java.util.TimeZone},
      *  and
-     *  {@link java.time.ZoneId}.
+     *  {@link java.time.ZoneId}.}</p>
      *
      *  @see Locale#getDefault()
      *  @see TimeZone#getDefault()
@@ -377,7 +392,7 @@ public abstract class TestBaseClass extends EasyMockSupport
     }   //  saveDefaultSettings()
 
     /**
-     *  Saves the default streams.
+     *  <p>{@summary Saves the default streams.}</p>
      */
     @BeforeEach
     protected final void saveDefaultStreams()
@@ -388,25 +403,27 @@ public abstract class TestBaseClass extends EasyMockSupport
     }   //  saveDefaultStreams()
 
     /**
-     *  Sets the thread test flag to {@true}, disabling that test.
+     *  <p>{@summary Sets the thread test flag to {@true}, disabling that
+     *  test.}</p>
      */
     public final void skipThreadTest() { m_SkipThreadTest = true; }
 
     /**
-     *  Keep the
-     *  {@linkplain System#getProperties() system properties}.
+     *  <p>{@summary Keep the
+     *  {@linkplain System#getProperties() system properties}.}</p>
      */
     @BeforeAll
     protected static void storeSystemProperties()
     {
+        //noinspection AccessOfSystemProperties
         m_SystemProperties = new Properties( getProperties() );
     }   //  storeSystemProperties()
 
     /**
-     *  Translates the escape sequences in a String. Refer to
+     *  <p>{@summary Translates the escape sequences in a String.} Refer to
      *  {@link String#translateEscapes()}
-     *  for the details.<br>
-     *  <br>Use this method to convert the input from CSV files or alike.
+     *  for the details.</p>
+     *  <p>Use this method to convert the input from CSV files or alike.</p>
      *
      *  @param  input   The input String; can be {@null}.
      *  @return The processed String; will be {@null} if the input was
@@ -424,26 +441,27 @@ public abstract class TestBaseClass extends EasyMockSupport
     }   //  translateEscapes()
 
     /**
-     *  Validates whether a class is really a static class.<br>
-     *  <br>A class is <i>static</i> when it has the following characteristics:
+     *  <p>{@summary Validates whether a class is really a static class.}</p>
+     *  <p>A class is <i>static</i> when it has the following
+     *  characteristics:</p>
      *  <ul>
-     *  <li>The class is final.</li>
-     *  <li>All methods are static.</li>
-     *  <li>Only the default constructor may exist, this has to be private,
-     *  and it has to throw an
-     *  {@link Error}
-     *  on invocation.</li>
+     *      <li>The class is final.</li>
+     *      <li>All methods are static.</li>
+     *      <li>Only the default constructor may exist, this has to be private,
+     *      and it has to throw an
+     *      {@link Error}
+     *      on invocation.</li>
      *  </ul>
-     *  If a test fails, the result is written to
-     *  {@link System#out}.<br>
-     *  <br>The method will not check for the {@code &#64;UtilityClass}
-     *  annotation as this has only the retention level {@code SOURCE}.
+     *  <p>If a test fails, the result is written to
+     *  {@link System#out}.</p>
+     *  <p>The method will not check for the {@code &#64;UtilityClass}
+     *  annotation as this has only the retention level {@code SOURCE}.</p>
      *
      *  @param  candidate   The class to inspect.
      *  @return {@true} if the class is in fact static, {@false}
      *      otherwise.
      */
-    @SuppressWarnings( {"ProhibitedExceptionThrown", "RedundantStreamOptionalCall", "OverlyComplexMethod"} )
+    @SuppressWarnings( {"ProhibitedExceptionThrown", "RedundantStreamOptionalCall", "OverlyComplexMethod", "BooleanMethodNameMustStartWithQuestion"} )
     protected final boolean validateAsStaticClass( final Class<?> candidate )
     {
         skipThreadTest();
