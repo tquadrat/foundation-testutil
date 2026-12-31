@@ -29,7 +29,7 @@ import org.apiguardian.api.API;
  *  <p>{@summary This class is meant as the base class for test data records.}</p>
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: TestDataBase.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: TestDataBase.java 1365 2026-12-30 22:55:51Z tquadrat $
  *  @since 0.1.0
  *
  *  @param  <E> The type of the expected result.

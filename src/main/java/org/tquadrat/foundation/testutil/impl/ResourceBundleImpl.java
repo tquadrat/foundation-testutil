@@ -33,7 +33,7 @@ import org.apiguardian.api.API;
  *  for testing purposes.}</p>
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: ResourceBundleImpl.java 1074 2023-10-02 12:05:06Z tquadrat $
+ *  @version $Id: ResourceBundleImpl.java 1365 2026-12-30 22:55:51Z tquadrat $
  *  @since 0.0.1
  */
 @API( status = STABLE, since = "0.0.1" )

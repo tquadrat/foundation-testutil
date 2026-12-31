@@ -64,7 +64,7 @@ import org.junit.jupiter.api.BeforeEach;
  *  <p>{@summary A base class for JUnit test classes.}</p>
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: TestBaseClass.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: TestBaseClass.java 1366 2026-12-31 10:25:45Z tquadrat $
  *  @since 0.0.5
  *
  *  @UMLGraph.link
@@ -188,7 +188,7 @@ public abstract class TestBaseClass extends EasyMockSupport
      *  selected packages only (and {@code org.tquadrat.test} may not be
      *  amongst these), or {@code org.tquadrat.test} is explicitly disabled
      *  with {@code -da} or {@code -disableassertions} (or – most mean! –
-     *  assertions are <i>only</i> activated for {@code org.tquadrat.test})}.
+     *  assertions are <i>only</i> activated for {@code org.tquadrat.test}).
      *  Therefore, the outcome of this method will not guarantee for one
      *  hundred per cent that assertion are always thrown where necessary.</p>
      *

@@ -49,7 +49,7 @@ import org.apiguardian.api.API;
  *  <p>{@summary Some methods that are useful in the context of testing.}</p>
  *
  *  @author Thomas Thrien - thomas.thrien@tquadrat.org
- *  @version $Id: TestUtils.java 1258 2026-06-04 18:33:06Z tquadrat $
+ *  @version $Id: TestUtils.java 1365 2026-12-30 22:55:51Z tquadrat $
  *  @since 0.1.0
  *
  *  @UMLGraph.link
